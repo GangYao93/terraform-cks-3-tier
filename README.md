@@ -1,1 +1,1 @@
-# terraform-cks-2-tier
+# terraform-cks-3-tier
